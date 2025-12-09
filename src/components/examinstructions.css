@@ -1,0 +1,128 @@
+/* =========================
+   EXAM INSTRUCTIONS PAGE
+   ========================= */
+
+/* Page Wrapper */
+.examinst-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a0dad, #00cfff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 2rem;
+  overflow: hidden;
+}
+
+/* Navbar */
+.examinst-navbar {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+.examinst-navbar-back button {
+  background: rgba(255,255,255,0.25);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.examinst-navbar-back button:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+.examinst-navbar h2 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Instructions Box */
+.examinst-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-grow: 1;
+  padding: 2rem 0;
+}
+
+.examinst-box {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  padding: 3rem 2.5rem;
+  margin-top: -50px;
+  border-radius: 20px;
+  max-width: 700px;
+  width: 90%;
+  text-align: left;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.examinst-box h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.examinst-box p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: rgba(255,255,255,0.9);
+}
+
+.examinst-box ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.examinst-box ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Start Exam Button */
+.examinst-btn {
+  background: #9b59b6; /* Luxury Purple */
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.examinst-btn:hover {
+  background: #8e44ad;
+}
+
+/* Error Text */
+.examinst-error {
+  color: #ff6b6b;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .examinst-box {
+    padding: 2rem 1.5rem;
+  }
+}

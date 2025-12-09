@@ -1,0 +1,137 @@
+/* =========================
+   STUDENT LOGIN PAGE STYLES
+   ========================= */
+
+/* Page Wrapper */
+.studentlogin-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a0dad, #00cfff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 2rem;
+  overflow: hidden;
+}
+
+/* Navbar */
+.studentlogin-navbar {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  color: #fff;
+  margin-bottom: 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.studentlogin-navbar-back button {
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.studentlogin-navbar-back button:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.studentlogin-navbar h2 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Main Content */
+.studentlogin-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-grow: 1;
+}
+
+.studentlogin-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  max-width: 450px;
+  width: 90%;
+  text-align: center;
+  color: #fff;
+}
+
+/* Forgot Password Button */
+.forgot-password {
+  margin-top: 0.8rem;
+  text-align: center;
+}
+
+.forgot-password button {
+  background: transparent;
+  border: none;
+  color: #6a0dad; /* Luxury purple accent */
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+
+.forgot-password button:hover {
+  color: #4b0082; /* Darker purple on hover */
+}
+
+/* Form */
+.studentlogin-form h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.studentlogin-form input {
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.studentlogin-form button {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #9b59b6; /* Luxury Purple */
+  color: #fff;
+  transition: 0.3s;
+}
+.studentlogin-form button:hover {
+  background: #8e44ad;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .studentlogin-box {
+    padding: 2rem 1.5rem;
+  }
+}

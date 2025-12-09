@@ -1,0 +1,150 @@
+/* =========================
+   PREMIUM ADMIN DASHBOARD STYLES
+   ========================= */
+
+.admindash-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a0dad, #00cfff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background animation (particles / gradient) */
+.admindash-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.05), transparent 70%);
+  animation: rotateBG 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes rotateBG {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Navbar */
+.admindash-navbar {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  color: #fff;
+  margin-bottom: 3rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  z-index: 2;
+}
+
+.admindash-navbar h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  padding-right: 500px;
+}
+
+.admindash-back-btn {
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.admindash-back-btn:hover {
+  background: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+/* Greeting / Profile */
+.admindash-greeting {
+  text-align: right;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+/* Dashboard cards grid */
+.admindash-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  width: 90%;
+  max-width: 1200px;
+  z-index: 2;
+}
+
+.admindash-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+  border: 2px solid transparent;
+}
+
+.admindash-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+  border: 2px solid #9b59b6;
+}
+
+/* Card Icons */
+.admindash-card i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #9b59b6, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Card Titles */
+.admindash-card h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Card Descriptions */
+.admindash-card p {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.75);
+}
+
+/* Footer */
+.admindash-footer {
+  margin-top: 4rem;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admindash-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

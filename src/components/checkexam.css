@@ -1,0 +1,197 @@
+/* =========================
+   PAGE WRAPPER
+   ========================= */
+.checkexam-wrapper {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #6a0dad, #00cfff);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+.checkexam-navbar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255,255,255,0.1);
+  padding: 1rem 2rem;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  margin-bottom: 2rem;
+}
+
+.ce-back-btn {
+  background: rgba(255,255,255,0.25);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.ce-back-btn:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* =========================
+   FILTER CARD
+   ========================= */
+.checkexam-filter-card {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.15);
+  padding: 1.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  backdrop-filter: blur(15px);
+  margin-bottom: 2rem;
+}
+
+.filter-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.filter-inputs select,
+.filter-inputs input {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.filter-inputs select {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.25);
+  color: rgb(19, 18, 18);           /* <-- Make the selected text black */
+}
+
+.filter-inputs input {
+  background: white;
+  color: #242323;
+}
+
+.filter-inputs button {
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background: #9b59b6;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.filter-inputs button:hover {
+  background: #8e44ad;
+}
+
+/* =========================
+   RESULT CARD
+   ========================= */
+.checkexam-result-card {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.1);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  backdrop-filter: blur(15px);
+}
+
+.exam-info p {
+  margin: 0.3rem 0;
+}
+
+.past-paper-link {
+  color: #00d4ff;
+  text-decoration: underline;
+}
+.past-paper-link:hover {
+  color: #00a9d6;
+}
+
+.answers-section {
+  margin-top: 2rem;
+}
+
+.answer-card {
+  background: rgba(255,255,255,0.15);
+  padding: 1rem;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.answer-card textarea {
+  width: 100%;
+  min-height: 60px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  padding: 0.5rem;
+  resize: vertical;
+}
+
+.answer-card input[type="number"] {
+  width: 120px;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  font-weight: 600;
+}
+
+.total-marks {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.save-grades-btn {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  background: #00d4ff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.save-grades-btn:hover {
+  background: #00a9d6;
+}
+
+.graded-msg {
+  margin-top: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+  .filter-inputs {
+    flex-direction: column;
+  }
+}

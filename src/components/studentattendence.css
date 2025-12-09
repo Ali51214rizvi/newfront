@@ -1,0 +1,148 @@
+/* =========================
+   PAGE WRAPPER
+   ========================= */
+.attendance-wrapper {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #6a0dad, #00cfff);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+.attendance-navbar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem 2rem;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  margin-bottom: 2rem;
+}
+
+.att-back-btn {
+  background: rgba(255,255,255,0.25);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.att-back-btn:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* =========================
+   FILTER CARD
+   ========================= */
+.attendance-filter-card {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.15);
+  padding: 1.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  backdrop-filter: blur(15px);
+  margin-bottom: 2rem;
+}
+
+.filter-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.filter-inputs select,
+.filter-inputs input {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  color: black; /* dropdown text black */
+}
+
+.filter-inputs select {
+  background: rgba(255,255,255,0.25);
+}
+
+.filter-inputs input {
+  background: rgba(255,255,255,0.2);
+}
+
+.filter-inputs button {
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background: #9b59b6;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.filter-inputs button:hover {
+  background: #8e44ad;
+}
+
+/* =========================
+   ATTENDANCE LIST
+   ========================= */
+.attendance-list-card {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.1);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  backdrop-filter: blur(15px);
+}
+
+.attendance-list-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.attendance-list-card th,
+.attendance-list-card td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+.attendance-list-card th {
+  background: rgba(255,255,255,0.15);
+  font-weight: 600;
+}
+
+.no-attendance-msg {
+  text-align: center;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+  .filter-inputs {
+    flex-direction: column;
+  }
+  .attendance-list-card table, 
+  .attendance-list-card th, 
+  .attendance-list-card td {
+    font-size: 0.9rem;
+  }
+}

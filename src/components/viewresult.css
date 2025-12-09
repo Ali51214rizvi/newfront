@@ -1,0 +1,146 @@
+/* =========================
+   PAGE LAYOUT
+   ========================= */
+.vr-pro-page {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a0dad, #00cfff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  color: #fff;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+.vr-pro-navbar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background: rgba(255,255,255,0.1);
+  padding: 1rem 2rem;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.vr-back-btn {
+  font-size: 1.5rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.vr-back-btn:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* =========================
+   FILTERS
+   ========================= */
+.vr-pro-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.vr-pro-filters select,
+.vr-pro-filters input {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+.vr-search-btn {
+  padding: 0.6rem 1.5rem;
+  background: #9b59b6;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.vr-search-btn:hover {
+  background: #8e44ad;
+}
+
+/* =========================
+   RESULT CARD
+   ========================= */
+.vr-pro-result-card {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.vr-pro-result-header h2 {
+  margin: 0;
+}
+.vr-score {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #00d4ff;
+  margin-top: 0.5rem;
+}
+
+/* =========================
+   CHART
+   ========================= */
+.vr-pro-chart {
+  margin: 2rem 0;
+}
+
+/* =========================
+   ANSWERS TABLE
+   ========================= */
+.vr-pro-answers-section {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+.vr-pro-answers-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.vr-pro-answers-table th,
+.vr-pro-answers-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+.vr-correct {
+  color: #00ffcc;
+  font-weight: bold;
+}
+.vr-incorrect {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* =========================
+   ANIMATIONS
+   ========================= */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media(max-width:768px){
+  .vr-pro-filters { flex-direction: column; }
+  .vr-pro-answers-table th, .vr-pro-answers-table td { font-size: 0.9rem; }
+}
